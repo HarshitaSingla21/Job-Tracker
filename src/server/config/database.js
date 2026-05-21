@@ -5,8 +5,8 @@ require('dotenv').config();
 const pool = new Pool({
   user: process.env.PGUSER || 'postgres',
   host: process.env.PGHOST || 'localhost',
-  database: process.env.PGDATABASE || 'jobtracker',
-  password: process.env.PGPASSWORD || 'Palakgarg',
+  database: process.env.PGDATABASE || 'tracker_job',
+  password: process.env.PGPASSWORD || 'H@rshu79733',
   port: Number(process.env.PGPORT || 5432),
 });
 

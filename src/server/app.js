@@ -12,7 +12,7 @@ const { startInterviewReminderCron } = require("./cron/interviewReminderCron");
 
 const app = express();
 app.use(cors());
-app.use(express.json());
+app.use(express.json()); 
 
 // Routes
 app.use("/api/auth", authRoutes);
@@ -20,6 +20,8 @@ app.use("/api/jobs", jobsRoutes);
 app.use("/api/resume", resumeRoutes);
 app.use("/api/interviews", interviewsRoutes);
 app.use("/api/notifications", notificationsRoutes);
+
+
 
 (async () => {
   try {

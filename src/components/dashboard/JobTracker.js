@@ -63,6 +63,7 @@ export default function JobTracker() {
     }
   }, [userId, favoritesOnly]);
 
+
   useEffect(() => {
     loadJobs();
   }, [loadJobs]);
